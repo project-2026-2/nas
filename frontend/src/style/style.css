@@ -1,0 +1,86 @@
+/* 전체 배경 설정 */
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center; 
+        align-items: center;     
+        background-color: #c3cfab; /* 기존의 연초록색 */
+        font-family: sans-serif;
+    }
+
+    /* 흰색 카드 박스 */
+    .container-box {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        text-align: center;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        width: 300px; /* 회원가입까지 고려해 살짝 넓힘 */
+    }
+
+    .container-box h2 {
+        margin-top: 0;
+        margin-bottom: 25px;
+        color: #333;
+    }
+
+    /* 입력창 공통 스타일 */
+    .container-box input[type="text"],
+    .container-box input[type="password"],
+    .container-box input[type="date"],
+    .container-box select {
+        width: 100%;
+        padding: 12px;
+        margin: 8px 0;
+        border-radius: 25px; /* 아주 둥글게 */
+        border: 1px solid #eee;
+        background-color: #f9f9f9;
+        box-sizing: border-box; /* 패딩 때문에 삐져나오는 것 방지 */
+        outline: none;
+    }
+
+    /* 이메일과 셀렉트 박스 나란히 배치할 때 */
+    .email-group {
+        display: flex;
+        gap: 5px;
+        align-items: center;
+    }
+    .email-group input { width: 60% !important; }
+    .email-group select { width: 40% !important; }
+
+    /* 라벨(글자) 왼쪽 정렬 */
+    label {
+        display: block;
+        text-align: left;
+        font-size: 13px;
+        margin-left: 10px;
+        color: #666;
+    }
+
+    /* 버튼 스타일 */
+    input[type="submit"] {
+        margin-top: 20px;
+        padding: 12px;
+        width: 100%;
+        border: none;
+        border-radius: 25px;
+        background-color: #a8b68a; /* 배경보다 살짝 진한 초록 */
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    input[type="submit"]:hover {
+        background-color: #8e9e72;
+    }
+
+    /* 하단 링크 */
+    .container-box a {
+        display: block;
+        margin-top: 15px;
+        color: #888;
+        text-decoration: none;
+        font-size: 13px;
+    }
